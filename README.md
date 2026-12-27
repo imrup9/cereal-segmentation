@@ -3,7 +3,7 @@
 An unsupervised machine learning project to segment breakfast cereals based on their nutritional profiles using multiple clustering algorithms.
 
 ## 📊 Dataset Overview
-The project uses the `cereal.csv` dataset, which contains nutritional information for 74 popular breakfast cereals.
+The project uses the `cereal.csv` dataset, which contains nutritional information for 74 popular breakfast cereals. 
 
 ### Nutritional Summary Statistics
 | Feature | Mean | Std Dev | Min | Max |
